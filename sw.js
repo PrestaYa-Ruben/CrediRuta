@@ -7,7 +7,7 @@
    a GitHub Pages para que los teléfonos reciban la nueva versión.
    ============================================================ */
 
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.12.1';
 const CACHE_PREFIX = 'crediruta-';
 const CACHE_NAME = CACHE_PREFIX + 'v' + APP_VERSION;
 
